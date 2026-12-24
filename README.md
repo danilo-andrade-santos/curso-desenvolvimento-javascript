@@ -46,10 +46,6 @@ O curso abordou:
 | [DOM](./04-javascript-dom) | Manipulação da página, eventos e formulários |
 | [Projetos](./projetos) | Catálogos de filmes e sites de pizzaria |
 
-## Como executar
+## Licença
 
-```bash
-git clone <url-do-repositorio>
-```
-
-Abra os arquivos `.html` no navegador. Os arquivos `.js` das aulas rodam com `node caminho/do/arquivo.js`.
+O código de minha autoria está sob a licença [MIT](./LICENSE). Imagens, ícones, certificado, marcas e materiais de aula de terceiros não estão incluídos e pertencem aos seus respectivos donos.
