@@ -1,0 +1,17 @@
+body {
+    background-color:darkgray;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+img {
+    margin: 1em ;
+    border: 5px solid black;
+}
+
+a[href*="https"] {
+    text-transform: uppercase;
+    font-weight: normal;
+    color: blue;
+    text-decoration: none;
+    border: 2px solid blue;
+}

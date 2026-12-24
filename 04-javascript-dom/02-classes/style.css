@@ -1,0 +1,50 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto';
+}
+
+.navbar {
+  width: 100%;
+  padding: 1em;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: dodgerblue;
+}
+
+.navbar__links {
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 2em;
+}
+
+button.change-theme {
+  background: none;
+  border: none;
+}
+
+button.change-theme:hover {
+  cursor: pointer;
+}
+
+.dark {
+    color: #FFF;
+}
+
+.navbar.darker {
+    background-color: darkblue;
+}
+
+body.dark {
+    background-color: black;
+}

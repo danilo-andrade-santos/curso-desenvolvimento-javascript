@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bitcount Grid Single", system-ui;
+}
+
+p {
+    margin: 1em;
+    font-size: 1.5em;
+    /*  */
+}
+
+.alinhamento {
+    text-align: center; /*tem também right e left*/
+}
+
+.espacamento {
+    letter-spacing: 2px;
+}
+
+.identacao {
+    text-indent: 1.5em;
+}
+
+.decoracao {
+    text-decoration: underline;
+    color: darkcyan;
+}
+
+.tranformacao {
+    text-transform: uppercase;
+}
+
+.sombra {
+    text-shadow: 5px 5px 2px pink;
+}
+
+.wrap {
+    width: 50%;
+    text-wrap: wrap;
+    background-color: antiquewhite;
+}
+
+.container {
+    color: white;
+    width: 300px;
+    height: 300px;
+    background-color: aquamarine;
+
+    margin: 1em;
+    border: 2px black;
+    padding: 1em;
+
+    overflow: scroll;
+    background-image: url('https://static.vecteezy.com/ti/vetor-gratis/p1/2070966-preto-poligonos-triangulos-mosaico-fundo-baixo-poli-geometrico-escuro-pano-de-fundo-vetor.jpg');
+}

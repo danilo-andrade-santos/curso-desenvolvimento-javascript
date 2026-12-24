@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <style>
+      a span {
+        transition: transform .5s;
+      }
+
+      a span:hover {
+        transform: translateX(-1);
+      }
+    </style>
+</head>
+<body>
+    <header>
+      <nav>
+        <div class="nav-links">
+          <ul class="liks">
+            <li>
+              <a href="./home.html"><img src="./images/images.jfif" width="30" /></a>
+            </li>
+            <li><a href="./shop.html">Shop</a></li>
+            <li><a href="./subscribe.html">Subscribe</a></li>
+            <li><a href="./about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="nav-search">
+          <input type="search" />
+        </div>
+      </nav>
+    </header>
+
+    <main>
+        <form action="./subscribe.html" method="POST">
+          <label for="user">User:</label>
+          <input type="text"><br>
+
+          <label for="email">Email:</label>
+          <input type="email">
+
+          <button type="submit">Subscribe</button>
+        </form>
+    </main>
+
+    <a href="./home.html"><span>&leftarrow;</span>Home</a>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tipos de inputs</title>
+    <style>
+        /* retira a necessidade de colocar br em geral(inputs) */
+        input {
+            display: block;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- Label é a marcação usada para associar um texto descritivo a um formulario -->
+    <label for="">Texto</label><input type="text">
+    <label for="">Senha</label><input type="password">
+    <label for="">Email</label><input type="email">
+    <label for="">Data</label><input type="date">
+    <label for="">Data e Hora</label><input type="datetimeloc">
+    <label for="">Numero</label><input type="number">
+    <label for="">Range</label><input type="range">
+    <label for="">Cores</label><input type="color">
+    <label for="">checkbox</label><input type="checkbox">
+
+    <form action="#">
+        <h3>Método de Entrega:</h3>
+        <label for="">Retirar em Casa</label><input type="radio" name="Entrega">
+        <label for="">Retirar na Autorizada</label><input type="radio" name="Entrega">
+        <!-- Nome tem que ser igual para funcionar a seleção de uma unica opção -->
+    </form>
+
+    <label for="">Arquive</label><input type="file" name="" id="" accept=".pdf, image/*">
+</body>
+</html>

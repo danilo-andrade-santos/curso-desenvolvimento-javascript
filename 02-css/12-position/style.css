@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Bitcount Grid Single", system-ui;
+}
+
+html {
+  scrollbar-color: red;
+}
+
+body {
+  height: 200vh;
+  background-color: gray;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: black;
+  color: white;
+  border-radius: 1em;
+}
+
+.container {
+  width: 200px;
+  height: 200px;
+  margin: 1.5em;
+  border: 2px solid black;
+}
+
+.container-inline {
+  display: inline-block;
+}
+
+.item-1 {
+  background: darkcyan;
+  position: fixed;
+  left: 500px;
+}
+
+.item-2 {
+  background: darkblue;
+  position: absolute;
+  top: 100px;
+  /* bottom: ; */
+  left: 250px;
+  /* right: ; */
+
+}
+
+.item-3 {
+  background: darkgreen;
+
+
+}
+.item-4 {background: darkred;}
+
+.item-5 {
+  background: darkorange;
+  position: relative;
+  left: 200px;
+}
+
+.item-6 {
+  background: darkorchid;
+  position: sticky;
+  left: 200px;
+
+}
+
+.inner {
+  width: 30px;
+  height: 30px;
+  border: 2px solid black;
+  background: dodgerblue;
+  position: absolute ;
+  top: 10px;
+  left: 10px;
+
+}
+
+/* absolute: refrencia na origem sobre um plano */
+/* fixed: referncia na origem também, sobre mas fica parado no scroll */
+
+/* relative: referencia no elementos em si, plano html mesmo */
+/* sticky: rferencia no elemento em si, parado no scroll */

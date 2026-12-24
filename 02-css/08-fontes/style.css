@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  margin: 1em;
+  border: 2px solid black;
+  padding: 10px 20px;
+  width: 300px;
+  height: 300px;
+}
+
+p {
+    font-size: 1.5em;
+    color: aquamarine;
+    font-weight: bolder;
+    font-style: italic;
+}
+
+h1 {
+    font-family: "BBH Sans Hegarty", sans-serif;
+}
+

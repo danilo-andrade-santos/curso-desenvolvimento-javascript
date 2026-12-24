@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+body {
+  background: cornsilk;
+  font-family: "Roboto";
+}
+
+ul {
+  list-style: none;
+}
+
+span {
+  font-size: 1.5em;
+  color:dodgerblue;
+  font-weight: 500;
+}
+
+.container {
+  width: 100%;
+  margin: 2em 0;
+
+  display: flex; /*muito importante, coloca em linha*/
+
+  justify-content: space-around; /*literalmente justifica os componentes*/
+}
+
+.card__infos,.card__price {
+  margin-left: 2.5em;
+}
+
+.card {
+  width: 300px;
+  height: 400px;
+  padding: 0.5em;
+  border: 2px solid black;
+  border-radius: 1em;
+  background-color: #c1e0e0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card__image {
+  max-width: 100%;
+  border-radius: inherit;
+  border: 1.5px solid black;
+}
+
+.card__title {
+  text-align: center;
+}
+
+/* trata do estilo tamanho cor do botão */
+.btn {
+  background-color: #536d88;
+  color: white;
+
+  padding: 1em 1em;
+  width: 10em;
+  margin-bottom: 1em;
+  border: none;
+  border-radius: 1em;
+}
+
+/*trata só do alinhamento do componente*/
+.card__btn {
+  align-self: center;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,59 @@
+/* seletor por tipo de elemento */
+p {
+    color: blue;
+}
+
+/* seletor por classe */
+.verde {
+    color: green;
+}
+
+/* seletor por i */
+#vermelho {
+    color: red;
+}
+
+/* seletor por atributo */
+a[href="https://google.com"] {
+    text-transform: uppercase;
+    font-weight: normal;
+    color: blue;
+    text-decoration: none;
+    border: 2px solid blue;
+}
+
+/* seletor universal */
+
+* {
+    /*margin: 0;*/
+    /*padding: 0;*/
+    font-family: Arial, Helvetica, sans-serif;
+    /*box-sizing: border-box;*/
+}
+
+/* seletor descendente (interno em qualquer nivel)*/
+div h2 {
+    color: purple;
+    font-weight: normal;
+}
+
+/* seletor filho (interno só no primeiro nivel)*/
+ul.filho > li {
+    background-color: yellow;
+}
+
+/* seletor irmao adjacente */
+h2 + p {
+    color: palevioletred;
+}
+
+/* seletor irmao geral */
+h2 ~ p {
+    border-bottom: blueviolet;
+    font-size: italic;
+}
+
+/* especifico 101 pontos */
+p.verde#vermelho {
+    background-color: aliceblue;
+}

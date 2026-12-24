@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(4, 200px);
+    grid-template-areas: 
+    "nav nav nav"
+    "sidebar main main"
+    "sidebar main main"
+    "footer footer footer";
+}
+
+nav {
+    background: green;
+    grid-area: nav;
+}
+
+aside {
+    background: blue;
+    grid-area: sidebar;
+}
+
+main {
+    background: orange;
+    grid-area: main;
+}
+
+footer {
+    background: red;
+    grid-area: footer;
+}

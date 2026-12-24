@@ -1,0 +1,47 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 300px;
+    height: 300px;
+    background: dodgerblue;
+
+    /* margin */
+    /* margin: 5px 10px 20px 30px; */
+    /* margin-top: 5px;
+    margin-right: 10px;
+    margin-bottom: 20px;
+    margin-left: 30px; */
+    margin: 10px 20px;
+
+    /* border-top-width: 10px;
+    border-top-style: double;
+    border-top-color: darkorange; */
+
+    
+    /* border: 5px solid purple; */
+
+    /* border-top: 10px dashed darkorange;
+    border-bottom: 10px dashed blue;
+    border-left: 10px dashed pink;
+    border-right: 10px dashed magenta; */
+
+    border-top: 10px ridge darkorange;
+    border-bottom: 10px ridge blue;
+    border-left: 10px ridge pink;
+    border-right: 10px ridge magenta;
+
+    /* padding */
+
+    /* padding-top: 5px;
+    padding-right: 10px;
+    padding-bottom: 20px;
+    padding-left: 30px; */
+
+    padding: 10px 20px 30px 5px;
+    
+
+}

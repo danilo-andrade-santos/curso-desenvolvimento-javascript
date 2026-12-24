@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css">
+    <title>DOM - Formulários</title>
+  </head>
+  <body>
+    <form action="./index.html" method="POST">
+      <label for="name">
+        Nome:
+        <input
+          class="name"
+          type="text"
+          name="name"
+          placeholder="EX: João Silva"
+        />
+      </label>
+      <label for="email">
+        Email:
+        <input
+          class="email"
+          type="email"
+          name="email"
+          placeholder="EX: joao.silva@gmail.com"
+        />
+      </label>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <script>
+
+        const form = document.querySelector('form');
+
+        form.addEventListener('submit', (e) => {
+
+            e.preventDefault();
+            const nome = form.name.value;
+            const email = form.email.value;
+
+            const user = {
+                nome: nome,
+                email: email
+            }
+            console.log(user);
+        })
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css">
+    <title>DOM - Classes</title>
+  </head>
+  <body>
+    <!-- nav.navbar>ul.navbar__links>li.link*4 -->
+    <nav class="navbar">
+      <ul class="navbar__links">
+        <li class="link">Home</li>
+        <li class="link">About</li>
+        <li class="link">Contact</li>
+        <li class="link">Careers</li>
+      </ul>
+
+      <button class="change-theme">
+        <img src="./theme.svg" alt="" class="theme" width="20"/>
+      </button>
+    </nav>
+
+    <script>
+
+      const changeThemeButton = document.querySelector('button.change-theme');
+
+      changeThemeButton.addEventListener('click', () => {
+
+        const body = document.querySelector('body');
+        const navbar = document.querySelector('nav.navbar');
+        const img = changeThemeButton.firstElementChild;
+
+        body.classList.toggle('dark');
+        navbar.classList.toggle('darker');
+
+        if (img.src.match('./theme.svg')) {
+          img.src = img.src.replace('theme.svg', 'light.svg');
+        } else {
+          img.src = img.src.replace('light.svg', 'theme.svg');
+        }
+      })
+
+    </script>
+  </body>
+</html>

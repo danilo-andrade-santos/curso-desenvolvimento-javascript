@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: red;
+    font-style: italic;
+}
+
+.px {
+    font-size: 10px;
+}
+
+.pt {
+    font-size: 10pt;
+}
+
+.cm {
+    font-size: 1cm;
+}
+
+.in {
+    font-size: 1in;
+}
+
+.d {
+    font-size: 10px;
+}
+
+.em {
+    font-size: 1em;
+    /* olha para o pai */
+}
+
+.rem {
+    font-size: 1rem;
+    /* olha para o html */
+}
+
+.container {
+    border: 2px solid black;
+    height: 100px;
+    margin-top: 1.5em;
+    padding-top: 2em;
+    font-size: 2em;
+    text-align: center;
+}
+
+.porcent {
+    width: 50%;
+    padding: .5em;
+    background-color: red;
+}
+
+.vw {
+    width: 50vw;
+    padding: .5em;
+    background-color: dodgerblue;
+}
+
+.vh {
+    width: 50vh;
+    padding: .5em;
+    background-color: blueviolet;
+}
+
+.vmax {
+    width: 50vmax;
+    padding: .5em;
+    background-color: cyan;
+}
+
+.vmin {
+    width: 50vmin;
+    padding: .5em;
+    background-color: violet;
+}
