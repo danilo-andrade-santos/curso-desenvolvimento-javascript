@@ -28,9 +28,13 @@ O curso abordou:
 
 ## Destaques
 
+### Projeto final: Task Manager
+
+[![Task Manager](./docs/task-manager.png)](./05-projeto-final)
+
 | Flexbox: cards de viagem | Catálogo de filmes |
 |---|---|
-| [![Cards de viagem com Flexbox](./docs/flexbox.png)](./02-css/14-flexbox) | [![Catálogo de filmes](./docs/filmes.png)](./projetos/02-filmes-css) |
+| [![Cards de viagem com Flexbox](./docs/flexbox.png)](./02-css/14-flexbox) | [![Catálogo de filmes](./docs/filmes.png)](./atividades-somativas/01-top-filmes) |
 
 | DOM: troca de tema |
 |---|
@@ -42,9 +46,10 @@ O curso abordou:
 |---|---|
 | [HTML](./01-html) | Estrutura, formulários, mídias, semântica e múltiplas páginas |
 | [CSS](./02-css) | Seletores, box model, posicionamento, Flexbox e Grid |
-| [JavaScript](./03-javascript) | 15 aulas e exercícios sobre os fundamentos da linguagem |
+| [JavaScript](./03-javascript) | 15 aulas sobre os fundamentos da linguagem |
 | [DOM](./04-javascript-dom) | Manipulação da página, eventos e formulários |
-| [Projetos](./projetos) | Catálogos de filmes e sites de pizzaria |
+| [Projeto final](./05-projeto-final) | Gerenciador de tarefas com manipulação do DOM |
+| [Atividades somativas](./atividades-somativas) | Enunciados e soluções das atividades avaliadas |
 
 ## Como executar
 

@@ -25,12 +25,3 @@ node aulas/01-aula_inicial.js
 | [`13-aula_objetos.js`](./aulas/13-aula_objetos.js) | Objetos |
 | [`14-aula_funcoes.js`](./aulas/14-aula_funcoes.js) | Funções |
 | [`15-aula_arrow_functions.js`](./aulas/15-aula_arrow_functions.js) | Arrow functions |
-
-## Atividades
-
-Exercícios de prática:
-
-- [Operadores matemáticos](./atividades/operadores_matematicos.js)
-- [Condicionais](./atividades/condicionais.js)
-- [Laço for](./atividades/for.js)
-- [Funções](./atividades/funcoes.js)
