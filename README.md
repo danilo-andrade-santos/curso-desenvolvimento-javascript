@@ -51,10 +51,6 @@ O curso abordou:
 | [Projeto final](./05-projeto-final) | Gerenciador de tarefas com manipulação do DOM |
 | [Atividades somativas](./atividades-somativas) | Enunciados e soluções das atividades avaliadas |
 
-## Como executar
+## Licença
 
-```bash
-git clone <url-do-repositorio>
-```
-
-Abra os arquivos `.html` no navegador. Os arquivos `.js` das aulas rodam com `node caminho/do/arquivo.js`.
+O código de minha autoria está sob a licença [MIT](./LICENSE). Imagens, ícones, certificado, marcas e materiais de aula de terceiros não estão incluídos e pertencem aos seus respectivos donos.
